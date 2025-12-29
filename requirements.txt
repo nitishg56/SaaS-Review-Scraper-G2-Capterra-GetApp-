@@ -1,0 +1,6 @@
+requests
+beautifulsoup4
+lxml
+python-dateutil
+playwright==1.42.0
+python-dateutil==2.9.0
